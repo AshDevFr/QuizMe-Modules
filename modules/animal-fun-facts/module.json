@@ -1,0 +1,91 @@
+{
+  "id": "animal-fun-facts",
+  "title": "Animal Fun Facts",
+  "description": "Weird, wild, and wonderful animal facts! Mostly true or false, with surprises around every corner. Perfect for curious minds of all ages.",
+  "version": "1.0.0",
+  "icon": "pawprint.fill",
+  "author": "QuizMe Team",
+  "categories": [
+    { "id": "mammals", "title": "Mammals", "parent": null },
+    { "id": "birds", "title": "Birds", "parent": null },
+    { "id": "ocean-creatures", "title": "Ocean Creatures", "parent": null },
+    { "id": "bugs-and-reptiles", "title": "Bugs & Reptiles", "parent": null },
+    { "id": "wild-records", "title": "Wild Records", "parent": null }
+  ],
+  "examPresets": [
+    {
+      "id": "fun-quiz",
+      "title": "Fun Quiz 🎉",
+      "description": "20 random animal fact questions. No pressure, just fun!",
+      "questionCount": 20,
+      "passingScore": null,
+      "failScore": null,
+      "stopOnPass": false,
+      "stopOnFail": false,
+      "timeLimit": null,
+      "allowRepeat": true,
+      "maxRepeats": null,
+      "allowSkip": true,
+      "allowHint": true,
+      "questionFilter": null,
+      "shuffleQuestions": true
+    },
+    {
+      "id": "true-or-false-blitz",
+      "title": "True or False Blitz ⚡",
+      "description": "20 true-or-false questions. Fast and fun — say 'true' or 'false'!",
+      "questionCount": 20,
+      "passingScore": 15,
+      "failScore": null,
+      "stopOnPass": false,
+      "stopOnFail": false,
+      "timeLimit": null,
+      "allowRepeat": true,
+      "maxRepeats": 1,
+      "allowSkip": true,
+      "allowHint": false,
+      "questionFilter": { "tags": ["true-false"], "categoryIds": null },
+      "shuffleQuestions": true
+    },
+    {
+      "id": "ocean-deep-dive",
+      "title": "Ocean Deep Dive 🌊",
+      "description": "Only ocean creature questions. How well do you know what lurks below?",
+      "questionCount": 100,
+      "passingScore": null,
+      "failScore": null,
+      "stopOnPass": false,
+      "stopOnFail": false,
+      "timeLimit": null,
+      "allowRepeat": true,
+      "maxRepeats": null,
+      "allowSkip": true,
+      "allowHint": true,
+      "questionFilter": { "tags": null, "categoryIds": ["ocean-creatures"] },
+      "shuffleQuestions": true
+    },
+    {
+      "id": "practice-all",
+      "title": "Practice All 📚",
+      "description": "All 100 questions with hints and explanations. Great for learning!",
+      "questionCount": 100,
+      "passingScore": null,
+      "failScore": null,
+      "stopOnPass": false,
+      "stopOnFail": false,
+      "timeLimit": null,
+      "allowRepeat": true,
+      "maxRepeats": null,
+      "allowSkip": true,
+      "allowHint": true,
+      "questionFilter": null,
+      "shuffleQuestions": false
+    }
+  ],
+  "config": {
+    "defaultMatchMode": "keyword",
+    "supportedModes": ["quiz", "chat", "study"],
+    "evaluationMode": "local",
+    "dynamicFields": null
+  }
+}

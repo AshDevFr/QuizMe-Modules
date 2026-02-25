@@ -1,0 +1,325 @@
+{
+  "sections": [
+    {
+      "id": "flamingo-facts",
+      "title": "Flamingo Fun Facts",
+      "content": "## Flamingos: The Pink Weirdos of the Bird World\n\nFlamingos are one of the most recognizable birds on Earth — and one of the strangest. Here's what makes them so remarkable.\n\n### Why Are They Pink?\n\nFlamingos are **not born pink**. Chicks hatch with white or pale gray feathers. Their famous rosy hue comes entirely from their diet. Flamingos eat brine shrimp, algae, and small crustaceans that are loaded with pigments called **carotenoids** — the same compounds that make carrots orange and tomatoes red.\n\nThese pigments accumulate in the flamingo's feathers and skin over time. Without them, a flamingo would be completely white. Even more surprisingly, when flamingo parents feed their chicks a nutritious crop milk, the milk is rich in red carotenoid pigments — and the parents temporarily lose some of their own pink color in the process.\n\n### What Is a Group of Flamingos Called?\n\nA group of flamingos is called a **flamboyance** — widely considered one of the best collective nouns in the animal kingdom. They can also be called a stand, a colony, or a pat. But flamboyance wins.\n\n### Weird Flamingo Facts\n\n- Flamingos can only eat when their head is **upside down** — their bill is specially designed to filter food from water in this position.\n- They often stand on **one leg**. Scientists believe this conserves body heat, as one leg can be tucked against the warm body while the other holds the bird up.\n- Flamingos are **monogamous** and perform elaborate synchronized dances to attract mates — full group performances involving hundreds of birds at once.\n- They can live for **20 to 30 years** in the wild.",
+      "categoryId": "birds",
+      "chunks": [
+        {
+          "id": "flamingo-facts-chunk-1",
+          "text": "Flamingos are not born pink. Chicks hatch with white or pale gray feathers. Their famous rosy hue comes entirely from their diet. Flamingos eat brine shrimp, algae, and small crustaceans that are packed with pigments called carotenoids — the same compounds that make carrots orange. Without these foods in their diet, a flamingo would be completely white.",
+          "sectionId": "flamingo-facts"
+        },
+        {
+          "id": "flamingo-facts-chunk-2",
+          "text": "When flamingo parents feed their chicks a nutritious crop milk, that milk is rich in red carotenoid pigments. As a result, the parents temporarily lose some of their own pink color while raising young. A group of flamingos is called a flamboyance, widely considered one of the best collective nouns in the animal kingdom. They can also be called a stand or a colony.",
+          "sectionId": "flamingo-facts"
+        },
+        {
+          "id": "flamingo-facts-chunk-3",
+          "text": "Flamingos can only eat when their head is upside down — their bill is specially designed to filter food from water in this inverted position. They often stand on one leg, which scientists believe conserves body heat. Flamingos are monogamous and perform elaborate synchronized group dances involving hundreds of birds to attract mates. In the wild, they can live for 20 to 30 years.",
+          "sectionId": "flamingo-facts"
+        }
+      ],
+      "relatedQuestionIds": ["aff-001", "aff-011", "aff-021", "aff-023"]
+    },
+    {
+      "id": "elephant-facts",
+      "title": "Elephant Facts",
+      "content": "## Elephants: Giants With Big Feelings\n\nElephants are the largest land animals on Earth, and also among the most emotionally complex.\n\n### Can Elephants Jump?\n\nElephants are one of the few animals that **cannot jump**. Their massive weight (up to 14,000 pounds for an African elephant) and the structure of their bones make it physically impossible. But they don't need to — they're fast enough (up to 25 mph), and they have other ways of getting over obstacles.\n\nOther animals that can't jump include hippos, rhinos, and sloths.\n\n### Elephant Emotions\n\n- Elephants **mourn their dead**, returning to bones of deceased family members and touching them gently with their trunks.\n- They experience **joy, grief, anger, and compassion** — some of the most complex emotional lives in the animal kingdom.\n- Elephants **recognize themselves in mirrors**, a sign of self-awareness shared by only a handful of species.\n\n### Amazing Elephant Facts\n\n- An elephant's trunk has **over 40,000 muscles** and no bones. It's strong enough to uproot a tree and delicate enough to pick up a single grain of rice.\n- Elephants communicate through **infrasound** — low-frequency rumbles that travel through the ground and can be detected by other elephants miles away through vibrations in their feet.\n- Baby elephants are born with **very little instinct** and learn most of their behaviors from their mothers and herd — much like human children.\n- An elephant's **lifespan is closely tied to its teeth**. They go through six sets of molars in their lifetime; when the last set wears down, they can no longer eat and die — typically around age 60 to 70.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "elephant-facts-chunk-1",
+          "text": "Elephants are the largest land animals on Earth and cannot jump. Their massive weight of up to 14,000 pounds and the structure of their bones make it physically impossible. Other animals that also cannot jump include hippos, rhinos, and sloths. Despite this, elephants can move quickly — reaching speeds of up to 25 miles per hour when needed.",
+          "sectionId": "elephant-facts"
+        },
+        {
+          "id": "elephant-facts-chunk-2",
+          "text": "Elephants have deeply complex emotional lives. They mourn their dead, returning to bones of deceased family members and touching them gently with their trunks. Elephants experience joy, grief, anger, and compassion. They also recognize themselves in mirrors, a sign of self-awareness shared by only a handful of species including great apes, dolphins, and magpies.",
+          "sectionId": "elephant-facts"
+        },
+        {
+          "id": "elephant-facts-chunk-3",
+          "text": "An elephant's trunk has over 40,000 muscles and no bones, making it powerful enough to uproot a tree and delicate enough to pick up a single grain of rice. Elephants communicate using infrasound — low-frequency rumbles that travel through the ground and can be detected by other elephants miles away through vibrations in their feet. An elephant's lifespan is tied to its teeth: they grow six sets of molars, and when the last set wears down, they can no longer eat.",
+          "sectionId": "elephant-facts"
+        }
+      ],
+      "relatedQuestionIds": ["aff-002"]
+    },
+    {
+      "id": "ocean-wonders",
+      "title": "Ocean Creature Wonders",
+      "content": "## The Deep Blue Weird\n\nThe ocean covers over 70% of Earth, and most of it remains unexplored. The creatures that live there are genuinely alien in their biology.\n\n### Octopuses: Nature's Shape-Shifters\n\nOctopuses have **three hearts**: two pump blood through the gills, and one circulates it through the body. Their blood is **blue**, because it uses copper-based hemocyanin instead of iron-based hemoglobin to carry oxygen. When octopuses swim, their main heart stops beating — which is why they prefer crawling.\n\nOctopuses are also extraordinarily intelligent. They can open jars, solve puzzles, recognize individual human faces, and even use tools.\n\n### Shrimp and Shellfish\n\nA **shrimp's heart is in its head** — technically in the cephalothorax, the fused head and thorax region. Shrimp are also essentially see-through, which is why you can sometimes spot their tiny beating heart.\n\nThe **mantis shrimp** is one of the most terrifying small animals in the ocean. It can punch with the speed and force of a bullet, fast enough to break aquarium glass. Its eyes have 16 types of photoreceptors (humans have 3), allowing it to see colors and wavelengths we can't even imagine.\n\n### Jellyfish: Ancient and Simple\n\nJellyfish have **no brain, no heart, and no bones**. They're about 95% water and navigate using a simple network of nerves. Despite this extraordinary simplicity, they've survived on Earth for over 500 million years — longer than trees, sharks, or dinosaurs.\n\n### Sharks\n\nContrary to popular belief, most sharks **do not need to keep swimming** to breathe. Only a few species — like great whites and mako sharks — are obligate ram ventilators. Most sharks can rest on the seafloor and pump water over their gills. Sharks have survived five mass extinction events and are one of the oldest animal groups on Earth.",
+      "categoryId": "ocean-creatures",
+      "chunks": [
+        {
+          "id": "ocean-wonders-chunk-1",
+          "text": "Octopuses have three hearts: two pump blood through the gills, and one circulates it through the body. Their blood is blue because it uses copper-based hemocyanin instead of iron-based hemoglobin to carry oxygen. When octopuses swim, their main heart actually stops beating — which is why they prefer crawling. Octopuses are also extraordinarily intelligent: they can open jars, solve puzzles, recognize individual human faces, and use tools.",
+          "sectionId": "ocean-wonders"
+        },
+        {
+          "id": "ocean-wonders-chunk-2",
+          "text": "A shrimp's heart is located in its head — more precisely in the cephalothorax, the fused head and thorax region. Shrimp are largely transparent, which is why you can sometimes spot their tiny beating heart. The mantis shrimp can punch with the speed and force of a bullet, fast enough to break aquarium glass. Its eyes contain 16 types of photoreceptors, compared to just three in humans.",
+          "sectionId": "ocean-wonders"
+        },
+        {
+          "id": "ocean-wonders-chunk-3",
+          "text": "Jellyfish have no brain, no heart, and no bones. They are composed of about 95 percent water and navigate using a simple nerve network called a nerve net. Despite this apparent simplicity, jellyfish have survived on Earth for over 500 million years — far longer than trees, dinosaurs, or sharks. Most shark species do not need to keep swimming to breathe; they can rest on the seafloor and actively pump water over their gills.",
+          "sectionId": "ocean-wonders"
+        },
+        {
+          "id": "ocean-wonders-chunk-4",
+          "text": "Starfish — now more accurately called sea stars — are not fish at all. They have no gills, no scales, and no fins, which are required features of fish. Sea stars are echinoderms, related to sea urchins and sand dollars. Scientists changed the preferred terminology to sea star specifically to avoid the misleading association with fish. Sea stars can regenerate lost arms, and some species can even regrow an entire body from a single severed arm.",
+          "sectionId": "ocean-wonders"
+        }
+      ],
+      "relatedQuestionIds": ["aff-005", "aff-006", "aff-019", "aff-022", "aff-028", "aff-032", "aff-034", "aff-035", "aff-093", "aff-097"]
+    },
+    {
+      "id": "bug-secrets",
+      "title": "Bug & Reptile Secrets",
+      "content": "## The Tiny, the Scaly, and the Surprisingly Brilliant\n\n### Butterflies Taste With Their Feet\n\nButterflies have **chemoreceptors on their feet** — sensors that detect chemical compounds when they land on a surface. This allows them to instantly taste a leaf when they land on it, helping them determine if it's the right plant to lay eggs on or whether it's safe to eat. The foot-tasting ability is up to 200 times more sensitive than the human tongue.\n\n### Chameleons Don't Camouflage Themselves\n\nOne of the biggest animal myths: chameleons change color to blend in. While this is partially true for their resting state, the dramatic color changes chameleons perform are primarily **social signals** — expressing dominance, attraction, mood, and temperature. Their resting color is already excellent camouflage; the flashy changes are chameleon conversation.\n\n### Spiders\n\n- Spiders have **eight legs**, which places them in the class Arachnida. Insects have six.\n- Most spiders have **eight eyes**, yet many species have poor eyesight — the eyes are optimized to detect motion, not detail.\n- Spiders produce **multiple types of silk** from different glands, each with different properties: some for webs, some for wrapping prey, some for egg sacs.\n\n### Slugs and Their Many Noses\n\nSlugs have **four noses** — two pairs of tentacles, each pair performing different sensory functions. The upper tentacles detect light and smell at a distance. The lower tentacles are used for close-range smelling and tasting. Despite being one of the slowest animals on Earth (top speed: about 0.03 mph), slugs have an excellent sense of smell.\n\n### Snails and Sleep\n\nIn times of drought or cold, snails enter **estivation** — a deep hibernation where they seal themselves inside their shell with a mucus membrane and can sleep for up to **three years**. Their metabolism slows to almost nothing during this time.",
+      "categoryId": "bugs-and-reptiles",
+      "chunks": [
+        {
+          "id": "bug-secrets-chunk-1",
+          "text": "Butterflies have chemoreceptors on their feet — sensors that detect chemical compounds when they land on a surface. This allows them to instantly taste a leaf when they touch it, helping determine if it is the right plant to lay eggs on. The foot-tasting ability is up to 200 times more sensitive than the human tongue. Chameleons change color primarily for social communication, not camouflage. Their color changes express dominance, attraction, and mood. Their resting color is already their best camouflage.",
+          "sectionId": "bug-secrets"
+        },
+        {
+          "id": "bug-secrets-chunk-2",
+          "text": "Spiders have eight legs, placing them in the class Arachnida, which is distinct from insects, which have six legs. Most spiders also have eight eyes, though many species have poor eyesight optimized for detecting motion rather than detail. Spiders produce multiple types of silk from different glands, each with different properties: some types form webs, others wrap prey, and others create egg sacs.",
+          "sectionId": "bug-secrets"
+        },
+        {
+          "id": "bug-secrets-chunk-3",
+          "text": "Slugs have four noses — two pairs of tentacles. The upper tentacles detect light and smell at a distance, while the lower tentacles handle close-range smelling and tasting. Despite being among the slowest animals on Earth at about 0.03 miles per hour, slugs have a surprisingly excellent sense of smell. Snails can enter estivation, a deep hibernation triggered by drought or cold, sealing themselves in their shells with a mucus membrane and sleeping for up to three years.",
+          "sectionId": "bug-secrets"
+        }
+      ],
+      "relatedQuestionIds": ["aff-003", "aff-018", "aff-020", "aff-025", "aff-026"]
+    },
+    {
+      "id": "bird-brilliance",
+      "title": "Bird Brilliance",
+      "content": "## Birds: Smarter and Weirder Than You Think\n\n### Crows: The Grudge-Holders\n\nCrows are among the most intelligent animals on Earth. Research at the University of Washington found that crows can **recognize individual human faces**, hold grudges against people who mistreated them, and even **teach other crows** which humans to distrust. If you're rude to a crow, it will tell its friends.\n\nCrows also use tools, solve multi-step puzzles, and have been observed using traffic to crack nuts — dropping them in intersections and waiting for cars to run over them, then collecting the pieces on red lights.\n\n### Owls: The Parliament\n\nA group of owls is called a **parliament** — named after the C.S. Lewis depiction of owls gathering to make wise decisions. Owls have **forward-facing eyes** that give them excellent depth perception for hunting, but they cannot move their eyes. Instead, they rotate their heads up to 270 degrees.\n\n### Penguins: Swimming Birds\n\nPenguins cannot fly through air, but they are exceptional swimmers — effectively **flying underwater**. They can reach speeds of 25 miles per hour in water, and some species can dive over 1,800 feet deep. Their wings evolved into flippers over millions of years.\n\n### The Ostrich Myth\n\nOstriches do **not bury their heads in the sand** when scared — this is a famous myth. They lower their heads to the ground to tend to their eggs, which are buried in nests. From a distance, this looks like head-burying. When threatened, ostriches run (up to 45 mph) or deliver powerful kicks. An ostrich kick can kill a lion.",
+      "categoryId": "birds",
+      "chunks": [
+        {
+          "id": "bird-brilliance-chunk-1",
+          "text": "Crows can recognize individual human faces, hold grudges against people who mistreated them, and teach other crows which humans to distrust. If you are rude to a crow, it will tell its friends. Crows also use tools, solve multi-step puzzles, and have been observed dropping nuts into traffic intersections and waiting for cars to crack them open before collecting the pieces during red lights.",
+          "sectionId": "bird-brilliance"
+        },
+        {
+          "id": "bird-brilliance-chunk-2",
+          "text": "A group of owls is called a parliament, named after the C.S. Lewis depiction of owls gathering to make wise decisions. Owls have forward-facing eyes that give them excellent depth perception for hunting, but they cannot move their eyes in their sockets. Instead, they rotate their heads up to 270 degrees to look around. Penguins cannot fly through air but are exceptional swimmers, reaching speeds of 25 miles per hour underwater. Some species can dive over 1,800 feet deep.",
+          "sectionId": "bird-brilliance"
+        },
+        {
+          "id": "bird-brilliance-chunk-3",
+          "text": "Ostriches do not bury their heads in the sand when scared — this is one of the most famous animal myths. They lower their heads to tend to eggs buried in ground nests, which from a distance appears to be head-burying. When threatened, ostriches run at speeds up to 45 miles per hour or deliver powerful kicks capable of killing a lion. They are the fastest running bird on Earth and the largest bird overall.",
+          "sectionId": "bird-brilliance"
+        }
+      ],
+      "relatedQuestionIds": ["aff-004", "aff-012", "aff-016", "aff-031", "aff-092"]
+    },
+    {
+      "id": "wild-records",
+      "title": "Wild Animal Records",
+      "content": "## The Biggest, Fastest, Strongest\n\n### The Blue Whale: The Ultimate Animal\n\nThe blue whale is the **largest animal on Earth** — and the largest animal ever known to have existed. They can grow up to **100 feet long** and weigh up to **200 tons**. A blue whale's tongue alone weighs as much as an elephant. Its heart is roughly the size of a small car and weighs around 400 pounds. The heartbeat is so loud it can be detected from 2 miles away.\n\n### The Cheetah: The Speed Champion\n\nThe cheetah is the **fastest land animal**, reaching up to 75 miles per hour. It can accelerate from 0 to 60 mph in about **3 seconds** — faster than most sports cars. However, cheetahs burn out quickly and can only maintain top speed for about 30 seconds before needing to rest.\n\n### Tiger Stripes: Unique and Skin-Deep\n\nEvery tiger has a **completely unique stripe pattern**, like a fingerprint. And those stripes aren't just on the fur — **tigers have striped skin** underneath. If you shaved a tiger (inadvisable), the stripe pattern would still be visible on its skin.\n\n### Polar Bears: Not What They Seem\n\nPolar bears have **black skin** under their white fur. The black skin absorbs sunlight for warmth — an important adaptation in the Arctic. Their fur is actually transparent and hollow, which scatters light and makes it appear white. Polar bears are also excellent swimmers, capable of swimming 100 miles without stopping.\n\n### The Mantis Shrimp: Small but Terrifying\n\nThe mantis shrimp packs a punch that travels at **50 miles per hour** — comparable to a rifle bullet. The strike generates enough force to break aquarium glass and even boil water momentarily through cavitation. Despite being only about 4 inches long, a mantis shrimp is housed in specialized tanks at aquariums because they have destroyed standard glass.\n\n### Gorillas and Human DNA\n\nGorillas share about **98.3% of their DNA** with humans, making them our second closest living relatives after chimpanzees. Gorillas have unique fingerprints and individual nose prints, just like humans.",
+      "categoryId": "wild-records",
+      "chunks": [
+        {
+          "id": "wild-records-chunk-1",
+          "text": "The blue whale is the largest animal on Earth and the largest animal ever known to have existed. Blue whales can grow up to 100 feet long and weigh up to 200 tons. A blue whale's tongue alone weighs as much as an elephant. Its heart is roughly the size of a small car, weighing around 400 pounds, and beats only 8 to 10 times per minute. The heartbeat is so loud it can be detected from two miles away.",
+          "sectionId": "wild-records"
+        },
+        {
+          "id": "wild-records-chunk-2",
+          "text": "The cheetah is the fastest land animal, reaching speeds of up to 75 miles per hour. It can accelerate from zero to 60 miles per hour in about three seconds, faster than most sports cars. However, cheetahs can only sustain this speed for about 30 seconds before needing to rest and recover. Tigers have completely unique stripe patterns — like fingerprints, no two are identical. Their stripes are not just on the fur but on the skin underneath as well.",
+          "sectionId": "wild-records"
+        },
+        {
+          "id": "wild-records-chunk-3",
+          "text": "Polar bears have black skin underneath their white fur. The black skin absorbs sunlight for warmth in the Arctic. Their fur is transparent and hollow, which scatters light and creates the appearance of white. Polar bears are excellent swimmers, capable of swimming over 100 miles without stopping. The mantis shrimp can punch at 50 miles per hour — comparable to a rifle bullet — generating enough force to break aquarium glass. Gorillas share about 98.3 percent of their DNA with humans and have unique fingerprints like humans.",
+          "sectionId": "wild-records"
+        }
+      ],
+      "relatedQuestionIds": ["aff-007", "aff-009", "aff-017", "aff-024", "aff-030", "aff-034", "aff-036", "aff-098"]
+    },
+    {
+      "id": "sleeping-animals",
+      "title": "How Animals Sleep",
+      "content": "## Sleep in the Animal Kingdom: Weird and Wonderful\n\n### Dolphins: Half Asleep\n\nDolphins practice **unihemispheric sleep** — only half their brain sleeps at a time. While one hemisphere rests, the other stays alert to watch for predators, navigate, and keep breathing. One eye stays open and one stays closed during this half-sleep. Dolphins can maintain this state for many hours.\n\n### Sloths: The Breath-Holding Slowpoke\n\nSloths are famous for being slow, and their extremely low metabolism has an unusual side effect: they can **hold their breath for up to 40 minutes** by slowing their heart rate dramatically. This is longer than dolphins, which max out around 15 minutes. In the wild, sloths spend up to 20 hours per day resting or sleeping.\n\n### Bears: The Long Sleepers\n\nBears can **hibernate for up to seven months**, surviving entirely on stored body fat. During hibernation, their heart rate drops from about 55 beats per minute down to just 8 beats per minute. Remarkably, mother bears give birth during hibernation and nurse cubs while barely conscious.\n\n### Snails: Three-Year Naps\n\nSnails can enter **estivation** — a hibernation-like state — during drought or cold. They seal themselves inside their shell using a dried mucus membrane and can sleep for up to **three years**. Their metabolism drops to nearly zero.\n\n### Ants: Power Nappers\n\nAnts do sleep — just not like us. Worker ants take about **250 micro-naps per day**, each lasting about one minute. That adds up to about four hours of sleep per day in tiny fragments. Queen ants sleep much longer: up to 9 hours per day, typically in longer stretches.\n\n### Sloths: Also Notable for Just Being Slow\n\nSloths travel at about 0.15 miles per hour on the ground — significantly faster than a garden snail's top speed of 0.03 miles per hour. So if a snail and a sloth had a race, the sloth would win. Neither would be winning any trophies.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "sleeping-animals-chunk-1",
+          "text": "Dolphins practice unihemispheric sleep — only half the brain sleeps at a time. While one hemisphere rests, the other stays alert to watch for predators, navigate, and control breathing. One eye stays open and one stays closed. Dolphins can maintain this half-sleep state for many hours. Sloths can hold their breath for up to 40 minutes by slowing their heart rate dramatically, which is longer than dolphins at around 15 minutes.",
+          "sectionId": "sleeping-animals"
+        },
+        {
+          "id": "sleeping-animals-chunk-2",
+          "text": "Bears can hibernate for up to seven months, surviving entirely on stored body fat. During hibernation, their heart rate drops from about 55 beats per minute to just 8 beats per minute. Mother bears give birth and nurse cubs during hibernation while barely conscious. Snails can enter estivation — a hibernation-like state — during drought or cold, sealing themselves in their shells with dried mucus and sleeping for up to three years.",
+          "sectionId": "sleeping-animals"
+        },
+        {
+          "id": "sleeping-animals-chunk-3",
+          "text": "Ants do sleep, but in a very fragmented way. Worker ants take about 250 micro-naps per day, each lasting about one minute, for a total of around four hours of sleep. Queen ants sleep much longer — up to nine hours a day in longer stretches. Sloths travel at about 0.15 miles per hour on the ground, while garden snails max out at 0.03 miles per hour, making sloths significantly faster than snails despite their reputation.",
+          "sectionId": "sleeping-animals"
+        }
+      ],
+      "relatedQuestionIds": ["aff-010", "aff-014", "aff-015", "aff-018", "aff-027", "aff-033"]
+    },
+    {
+      "id": "wombat-and-weird",
+      "title": "Surprisingly Weird Animals",
+      "content": "## The Animal Kingdom's Hall of Strange\n\n### Wombats: Cube Poop Pioneers\n\nWombats are the only animals in the world that produce **cube-shaped feces**. This isn't something they do intentionally — the cubic shape emerges from the structure of their intestines. The varying elasticity in their intestinal walls causes the poop to form cube shapes as it passes through. Wombats use their droppings to mark territory, and cubes are less likely to roll away from prominent display spots.\n\nThis is such a scientifically interesting phenomenon that researchers won an Ig Nobel Prize (a parody Nobel Prize for unusual science) in 2019 for studying how wombats make cube poop.\n\n### Koalas: Fingerprint Confusion\n\nKoala fingerprints are nearly **identical to human fingerprints** — with the same loop, whorl, and arch patterns. The similarity is so striking that koala fingerprints have occasionally appeared at crime scenes and confused forensic investigators. This is a remarkable example of **convergent evolution**: two very distantly related animals developing the same biological feature independently.\n\n### Group Name Highlights\n\nAnimals have some wonderful collective nouns:\n\n- A group of **cats** is a **clowder**\n- A group of **kittens** is a **kindle**\n- A group of **flamingos** is a **flamboyance**\n- A group of **owls** is a **parliament**\n- A group of **crows** is a **murder**\n- A group of **jellyfish** is a **smack**\n- A group of **otters** is a **romp**\n- A group of **wild cats** can be called a **destruction**\n\n### Gorillas: Our Surprisingly Close Relatives\n\nGorillas share about **98.3% of their DNA** with humans. They have unique fingerprints and nose prints, just like us. Gorillas are gentle animals despite their intimidating size — they eat mostly plants and live in close-knit family groups led by a dominant silverback male.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "wombat-and-weird-chunk-1",
+          "text": "Wombats are the only animals in the world that produce cube-shaped feces. The cubic shape is caused by the varying elasticity of their intestinal walls, which mold the droppings into cubes as they pass through. Wombats use droppings to mark territory, and cubes are less likely to roll away from prominent spots. This phenomenon was the subject of a 2019 Ig Nobel Prize, awarded for unusual scientific research.",
+          "sectionId": "wombat-and-weird"
+        },
+        {
+          "id": "wombat-and-weird-chunk-2",
+          "text": "Koala fingerprints are nearly identical to human fingerprints, sharing the same loop, whorl, and arch patterns. The resemblance is so strong that koala fingerprints have occasionally confused forensic investigators at crime scenes. This is a case of convergent evolution, where two very distantly related animals independently develop the same biological feature.",
+          "sectionId": "wombat-and-weird"
+        },
+        {
+          "id": "wombat-and-weird-chunk-3",
+          "text": "Animals have wonderful collective nouns. A group of cats is called a clowder, a group of kittens is a kindle, and a group of wild cats can be called a destruction. A group of flamingos is a flamboyance, a group of owls is a parliament, a group of crows is a murder, a group of jellyfish is a smack, and a group of otters is a romp.",
+          "sectionId": "wombat-and-weird"
+        },
+        {
+          "id": "wombat-and-weird-chunk-4",
+          "text": "Gorillas share about 98.3 percent of their DNA with humans, making them our second closest living relatives after chimpanzees. They have unique fingerprints and nose prints, just like us. Gorillas are gentle animals despite their intimidating size. They eat mostly plants and live in close-knit family groups led by a dominant silverback male.",
+          "sectionId": "wombat-and-weird"
+        }
+      ],
+      "relatedQuestionIds": ["aff-008", "aff-013", "aff-029", "aff-036", "aff-089"]
+    },
+    {
+      "id": "hippo-giraffe",
+      "title": "Hippos & Giraffes: African Giants",
+      "content": "## Hippos & Giraffes: Africa's Strangest Giants\n\n### Giraffes: Seven Bones, Purple Tongues\n\nGiraffes have the same number of neck vertebrae as humans: exactly **seven**. The difference is that each giraffe vertebra can be over 10 inches long. This seven-vertebra rule is remarkably consistent across nearly all mammals, from mice to blue whales.\n\nGiraffe tongues are **18 to 20 inches long** and dark bluish-purple in color. Scientists believe the darker pigmentation acts as a natural sunscreen, protecting the tongue during the many hours a giraffe spends feeding with its tongue fully extended in direct sunlight. Their tongues are also prehensile, meaning giraffes can use them to grasp and strip leaves from thorny branches.\n\nA group of giraffes is called a **tower**, which makes perfect sense for the world's tallest animals. Adult giraffes can stand up to 18 feet tall.\n\n### Hippopotamuses: Blood Sweat and Surprising Speed\n\nHippos secrete a reddish-pink oily substance from their skin that is sometimes called **blood sweat**. It is neither blood nor sweat. The secretion acts as a natural sunscreen, moisturizer, and antimicrobial agent, protecting the hippo's sensitive skin from the harsh African sun and waterborne bacteria.\n\nDespite their enormous size (up to 4,000 pounds), hippos are surprisingly fast and dangerous. They can run at speeds of up to **20 miles per hour** on land and are considered one of the most dangerous large animals in Africa. Hippos are highly territorial in water and have been known to capsize boats.\n\nA group of hippos is called a **bloat**, which is both accurate and hilarious.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "hippo-giraffe-chunk-1",
+          "text": "Giraffes have the same number of neck vertebrae as humans: exactly seven. Each giraffe vertebra can be over 10 inches long, while a human's are much smaller. This seven-vertebra rule holds for nearly all mammals, from mice to blue whales. Giraffe tongues are 18 to 20 inches long and dark bluish-purple, which scientists believe acts as natural sunscreen during the many hours giraffes spend feeding in direct sunlight.",
+          "sectionId": "hippo-giraffe"
+        },
+        {
+          "id": "hippo-giraffe-chunk-2",
+          "text": "A group of giraffes is called a tower, fitting for the world's tallest animals at up to 18 feet. Hippos secrete a reddish-pink oily substance from their skin called blood sweat, though it is neither blood nor sweat. This secretion acts as a natural sunscreen, moisturizer, and antimicrobial agent. Despite weighing up to 4,000 pounds, hippos can run at 20 miles per hour on land and are considered one of the most dangerous large animals in Africa. A group of hippos is called a bloat.",
+          "sectionId": "hippo-giraffe"
+        }
+      ],
+      "relatedQuestionIds": ["aff-039", "aff-040", "aff-087", "aff-090"]
+    },
+    {
+      "id": "bee-facts",
+      "title": "Brilliant Bees",
+      "content": "## Bees: Tiny Geniuses of the Insect World\n\n### The Hive's Workforce\n\nAll worker bees are **female**. They do everything: gathering nectar, making honey, guarding the hive, nursing larvae, building comb, and regulating hive temperature. Male bees are called **drones**, and their sole purpose is to mate with a queen. Drones cannot sting, do not gather food, and are expelled from the hive before winter.\n\n### Bee Eyes\n\nBees have **five eyes**: two large compound eyes on the sides of their head that detect movement, color, and polarized light, plus three smaller simple eyes called **ocelli** on top of their head that sense light intensity and help with navigation. Bees can also see **ultraviolet light**, which reveals hidden patterns on flowers that guide them to nectar.\n\n### Face Recognition\n\nResearch published in the Journal of Experimental Biology found that honeybees can learn to **recognize individual human faces** using configural processing, the same method humans use. This suggests face recognition does not require a large or mammalian brain.\n\n### Ancient Honey Makers\n\nBees have been making honey for at least **150 million years**. Ancient bee fossils have been found preserved in amber alongside dinosaur remains. Honey is one of the few foods that essentially never spoils: honey found in Egyptian tombs over 3,000 years old was tasted by archaeologists and found completely edible.\n\n### Communication\n\nBees communicate the location of food sources through the **waggle dance**, a figure-eight movement that encodes both the direction and distance of flowers relative to the sun. The dance is so precise that other bees can navigate to a food source miles away based on the dance alone.",
+      "categoryId": "bugs-and-reptiles",
+      "chunks": [
+        {
+          "id": "bee-facts-chunk-1",
+          "text": "All worker bees are female. They gather nectar, make honey, guard the hive, nurse larvae, and regulate hive temperature. Male bees are called drones, and their sole purpose is to mate with a queen. Drones cannot sting, do not gather food, and are expelled from the hive before winter. Bees have five eyes: two large compound eyes on the sides that detect movement and color, plus three simple eyes called ocelli on top that sense light intensity.",
+          "sectionId": "bee-facts"
+        },
+        {
+          "id": "bee-facts-chunk-2",
+          "text": "Bees can see ultraviolet light, which reveals hidden patterns on flowers that guide them to nectar. Research published in the Journal of Experimental Biology found that honeybees can learn to recognize individual human faces using configural processing, the same method humans use. This suggests that face recognition does not require a large or mammalian brain.",
+          "sectionId": "bee-facts"
+        },
+        {
+          "id": "bee-facts-chunk-3",
+          "text": "Bees have been making honey for at least 150 million years. Ancient bee fossils have been found preserved in amber alongside dinosaur remains. Honey essentially never spoils: honey found in Egyptian tombs over 3,000 years old was tasted by archaeologists and found completely edible. Bees communicate the location of food sources through the waggle dance, a figure-eight movement that encodes both direction and distance relative to the sun.",
+          "sectionId": "bee-facts"
+        }
+      ],
+      "relatedQuestionIds": ["aff-075", "aff-081", "aff-083", "aff-088"]
+    },
+    {
+      "id": "ancient-survivors",
+      "title": "Ancient Survivors",
+      "content": "## Animals Older Than Time\n\nSome animals alive today belong to lineages that predate trees, dinosaurs, and even most plant life on Earth.\n\n### Sharks: Older Than Trees\n\nSharks first appeared about **450 million years ago**. Trees did not evolve until roughly 350 million years ago, meaning sharks predate trees by about 100 million years. Sharks have also survived all **five mass extinction events** in Earth's history, including the one that wiped out the dinosaurs. Modern sharks are remarkably diverse, with over 500 species ranging from the 8-inch dwarf lanternshark to the 40-foot whale shark.\n\n### The Immortal Jellyfish\n\n*Turritopsis dohrnii*, the **immortal jellyfish**, can revert to its juvenile polyp state after reaching adulthood, essentially hitting a biological reset button. It can cycle through this process indefinitely, making it theoretically immortal. Scientists are studying it for clues to human aging and cellular regeneration. In practice, most immortal jellyfish still die from disease or predation.\n\n### Dragonflies: Prehistoric Predators\n\nDragonflies have existed for over **300 million years**, about 100 million years before the dinosaurs appeared. Prehistoric dragonflies called Meganeuropsis had wingspans up to **2.5 feet**, made possible by higher oxygen levels in the ancient atmosphere. Modern dragonflies are the most successful aerial hunters on Earth, catching prey mid-flight with a **95% success rate**, compared to about 25% for lions.\n\n### Horseshoe Crabs\n\nHorseshoe crabs have remained virtually unchanged for **450 million years**. Their blue, copper-based blood is used in modern medicine to test for bacterial contamination in vaccines and medical devices. A single horseshoe crab's blood can be worth $60,000.",
+      "categoryId": "wild-records",
+      "chunks": [
+        {
+          "id": "ancient-survivors-chunk-1",
+          "text": "Sharks first appeared about 450 million years ago, roughly 100 million years before trees evolved. Sharks have survived all five mass extinction events in Earth's history. Modern sharks are remarkably diverse, with over 500 species. The immortal jellyfish, Turritopsis dohrnii, can revert to its juvenile polyp state after reaching adulthood. It can cycle through this process indefinitely, making it theoretically immortal, though most still die from disease or predation.",
+          "sectionId": "ancient-survivors"
+        },
+        {
+          "id": "ancient-survivors-chunk-2",
+          "text": "Dragonflies have existed for over 300 million years, about 100 million years before dinosaurs appeared. Prehistoric dragonflies had wingspans up to 2.5 feet, made possible by higher oxygen levels in the ancient atmosphere. Modern dragonflies catch prey mid-flight with a 95 percent success rate, making them the most successful aerial hunters on Earth. Horseshoe crabs have remained virtually unchanged for 450 million years, and their copper-based blue blood is used in modern medicine to test for bacterial contamination.",
+          "sectionId": "ancient-survivors"
+        }
+      ],
+      "relatedQuestionIds": ["aff-070", "aff-071", "aff-076"]
+    },
+    {
+      "id": "bat-and-flying",
+      "title": "Bats: The Flying Mammals",
+      "content": "## Bats: Misunderstood Masters of the Night Sky\n\n### Not Blind at All\n\nAll bat species have functioning eyes and can see. The phrase \"blind as a bat\" is completely wrong. Many bats use **echolocation** for precision navigation in the dark, emitting high-frequency sounds that bounce off objects and return as echoes. But their eyes still work perfectly well. Some large fruit bats (also called flying foxes) have excellent daytime vision and rely on sight more than echolocation.\n\n### The Only Flying Mammals\n\nBats are the **only mammals capable of true sustained flight**. Flying squirrels and sugar gliders can only glide. There are over **1,400 species** of bats, making up about 20% of all classified mammal species on Earth. Bats range in size from the bumblebee bat (the world's smallest mammal at about 1.1 inches) to flying foxes with wingspans over 5 feet.\n\n### Ecological Importance\n\nBats are critical to ecosystems worldwide. Insectivorous bats consume enormous quantities of mosquitoes, moths, and agricultural pests. A single little brown bat can eat up to **1,000 mosquitoes per hour**. Fruit bats pollinate hundreds of plant species and disperse seeds across tropical forests. Without bats, we would lose bananas, mangoes, agave (used for tequila), and many other crops.\n\n### Bat Roosting\n\nBats sleep hanging upside down because their lightweight bones and tendons lock their feet in a gripping position without any muscular effort. Hanging upside down also allows them to take off quickly by simply letting go and falling into flight.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "bat-and-flying-chunk-1",
+          "text": "All bat species have functioning eyes and can see. The phrase blind as a bat is completely wrong. Many bats use echolocation for precision navigation, emitting high-frequency sounds that bounce off objects and return as echoes. Some large fruit bats have excellent daytime vision and rely on sight more than echolocation. Bats are the only mammals capable of true sustained flight. Flying squirrels and sugar gliders can only glide.",
+          "sectionId": "bat-and-flying"
+        },
+        {
+          "id": "bat-and-flying-chunk-2",
+          "text": "There are over 1,400 species of bats, making up about 20 percent of all classified mammal species on Earth. Bats range from the bumblebee bat, the world's smallest mammal at about 1.1 inches, to flying foxes with wingspans over 5 feet. A single little brown bat can eat up to 1,000 mosquitoes per hour. Fruit bats pollinate hundreds of plant species and disperse seeds across tropical forests. Bats sleep hanging upside down because their tendons lock their feet in a gripping position without muscular effort.",
+          "sectionId": "bat-and-flying"
+        }
+      ],
+      "relatedQuestionIds": ["aff-041", "aff-054"]
+    },
+    {
+      "id": "aussie-animals",
+      "title": "Australian Animals",
+      "content": "## Australia: Where the Animals Are Extra Strange\n\nAustralia's long geographic isolation produced some of the most unusual animals on Earth.\n\n### Kangaroos: Forward Only\n\nBaby kangaroos are called **joeys**. At birth, a joey is about the size of a grape. It immediately crawls into its mother's pouch, where it stays for about six months, growing steadily until it is ready to hop around on its own.\n\nKangaroos **cannot walk backwards** because of the shape and size of their hind legs and large muscular tail, which together function as a forward-moving tripod. This is one reason the kangaroo appears on Australia's coat of arms, symbolizing a nation that only moves forward. The emu, which also cannot walk backwards, appears on the other side for the same reason.\n\nKangaroos are also powerful swimmers and will sometimes lure predators into water, where they can hold the attacker's head underwater with their front paws.\n\n### The Platypus: Nature's Remix\n\nThe platypus is one of only **five species of egg-laying mammals** (monotremes). It has a duck-like bill, a beaver-like tail, and venomous spurs on its hind legs. When European scientists first encountered a platypus specimen, they thought it was a hoax made by stitching different animals together.\n\n### Emus: Also Forward Only\n\nLike kangaroos, emus cannot walk backwards. They are the second-largest living bird (after the ostrich) and can run at speeds up to 30 miles per hour. Australia once fought a literal war against emus in 1932, and the emus won.",
+      "categoryId": "mammals",
+      "chunks": [
+        {
+          "id": "aussie-animals-chunk-1",
+          "text": "Baby kangaroos are called joeys. At birth, a joey is about the size of a grape. It immediately crawls into its mother's pouch and stays for about six months. Kangaroos cannot walk backwards because of the shape and size of their hind legs and muscular tail, which function as a forward-moving tripod. This is one reason the kangaroo appears on Australia's coat of arms, symbolizing a nation that only moves forward.",
+          "sectionId": "aussie-animals"
+        },
+        {
+          "id": "aussie-animals-chunk-2",
+          "text": "Kangaroos are powerful swimmers and will sometimes lure predators into water, where they can hold the attacker's head underwater. The platypus is one of only five species of egg-laying mammals, called monotremes. It has a duck-like bill, a beaver-like tail, and venomous spurs on its hind legs. When European scientists first saw a platypus specimen, they thought it was a hoax. Emus also cannot walk backwards and can run at up to 30 miles per hour.",
+          "sectionId": "aussie-animals"
+        }
+      ],
+      "relatedQuestionIds": ["aff-044", "aff-045"]
+    },
+    {
+      "id": "extreme-animals",
+      "title": "Extreme Animal Abilities",
+      "content": "## Extreme Animals: Breaking the Rules of Biology\n\nSome animals possess abilities so extreme they seem impossible.\n\n### Fleas: The Super Jumpers\n\nA flea can jump up to **13 inches**, more than 200 times its own body length. Relative to size, this would be like a human jumping over a 75-story building. Fleas store energy in a protein called **resilin** that functions like a compressed spring, releasing explosive force when triggered. Fleas can accelerate at 100 times the force of gravity during a jump.\n\n### Cockroaches: The Survivors\n\nA cockroach can survive for **several weeks without its head**. Cockroaches breathe through spiracles in their body segments rather than through their mouths, and their open circulatory system means the neck seals quickly without fatal blood loss. A decapitated cockroach eventually dies of dehydration since it can no longer drink. Cockroaches can also hold their breath for up to 40 minutes and survive being submerged in water for 30 minutes.\n\n### The Pistol Shrimp: Sonic Weapon\n\nThe pistol shrimp snaps its claw so fast it creates a **cavitation bubble** reaching about 8,000 degrees Fahrenheit and produces a shockwave up to **218 decibels**, louder than a gunshot. The bubble stuns or kills prey instantly. A chorus of pistol shrimp snapping simultaneously can scramble submarine sonar. Despite being only about 1 to 2 inches long, the pistol shrimp is considered one of the loudest animals in the ocean.\n\n### Tardigrades: The Indestructible\n\nTardigrades (water bears) can survive in the vacuum of space, temperatures near absolute zero, boiling water, crushing pressures six times that of the deepest ocean trenches, and radiation hundreds of times the lethal dose for humans. They enter a state called **cryptobiosis**, reducing their metabolism to nearly zero until conditions improve.",
+      "categoryId": "wild-records",
+      "chunks": [
+        {
+          "id": "extreme-animals-chunk-1",
+          "text": "A flea can jump up to 13 inches, more than 200 times its own body length. This would be like a human jumping over a 75-story building. Fleas store energy in a protein called resilin that releases explosive force like a compressed spring, accelerating at 100 times the force of gravity. A cockroach can survive for several weeks without its head because it breathes through spiracles in its body segments. A decapitated cockroach eventually dies of dehydration since it can no longer drink.",
+          "sectionId": "extreme-animals"
+        },
+        {
+          "id": "extreme-animals-chunk-2",
+          "text": "The pistol shrimp snaps its claw so fast it creates a cavitation bubble reaching about 8,000 degrees Fahrenheit and produces a shockwave up to 218 decibels, louder than a gunshot. The bubble stuns or kills prey instantly. A chorus of pistol shrimp can scramble submarine sonar. Tardigrades can survive in the vacuum of space, extreme temperatures, crushing pressures, and lethal radiation by entering cryptobiosis, reducing their metabolism to nearly zero.",
+          "sectionId": "extreme-animals"
+        }
+      ],
+      "relatedQuestionIds": ["aff-077", "aff-085", "aff-086"]
+    }
+  ]
+}
